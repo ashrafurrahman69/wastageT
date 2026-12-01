@@ -1,0 +1,13 @@
+{
+  "java.jdt.ls.java.home": "C:\\Users\\ashra\\.jdks\\jbr-21.0.11",
+  "java.import.gradle.java.home": "C:\\Users\\ashra\\.jdks\\jbr-21.0.11",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-21",
+      "path": "C:\\Users\\ashra\\.jdks\\jbr-21.0.11",
+      "default": true
+    }
+  ],
+  "gradle.java.home": "C:\\Users\\ashra\\.jdks\\jbr-21.0.11",
+  "dart.flutterSdkPath": "C:\\flutter\\flutter"
+}

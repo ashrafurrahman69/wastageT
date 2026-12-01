@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WastageT</string>
+    <string name="accessibility_service_label">WastageT Reels &amp; Shorts Counter</string>
+    <string name="accessibility_service_description">WastageT uses accessibility only to detect and count short-form videos (such as Instagram Reels, YouTube Shorts, and Facebook Reels) in real time while tracking digital wellbeing. No personal messages, typed text, passwords, or video content are ever collected, read, or transmitted off your device.</string>
+    <string name="tracking_channel_name">Screen Time Monitoring</string>
+    <string name="tracking_channel_desc">Active foreground tracking service and floating timer overlay</string>
+    <string name="limits_channel_name">Digital Wellbeing &amp; Limits</string>
+    <string name="limits_channel_desc">Alerts when daily screen time or short-video goals are reached</string>
+</resources>
+
